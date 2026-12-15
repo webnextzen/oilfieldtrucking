@@ -1,0 +1,1 @@
+<resources><style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:windowBackground">#17232D</item><item name="android:colorAccent">#E59A35</item><item name="android:windowLightStatusBar">false</item></style></resources>
